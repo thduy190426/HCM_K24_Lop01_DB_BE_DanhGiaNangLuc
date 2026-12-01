@@ -1,8 +1,8 @@
 # Bài làm CinemaBox – Database + Backend
 
-Họ tên:
-Mã sinh viên:
-Lớp:
+Họ tên: Trần Hoàng Duy
+Mã sinh viên: PTIT-HCM-047
+Lớp: CNTT1
 
 ## Pha 1 (không dùng AI)
 
